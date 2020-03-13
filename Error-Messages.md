@@ -1,6 +1,6 @@
 Below you can find error messages and their explanations.
 
-## Cannot create a new Model instance.
+## "Cannot create a new Model instance."
 
 Since the Model class is an "abstract" class (abstract in real OOP languages) one cannot instantiate a new Model instance using `new` keyword, e.g.;
 ```js
