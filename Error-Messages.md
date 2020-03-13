@@ -1,5 +1,3 @@
-# FAQ
-
 Below you can find error messages and their explanations.
 
 ## Cannot create a new Model instance.
